@@ -30,14 +30,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[clihisn.nexustool.fun](https://clihisn.nexustool.fun/)** |
-| **Full URL** | `https://clihisn.nexustool.fun/` |
+| **Direct link** | **[clihisn.moltora.com](https://clihisn.moltora.com/)** |
+| **Full URL** | `https://clihisn.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[clihisn.nexustool.fun](https://clihisn.nexustool.fun/)** in your browser
+1. Open **[clihisn.moltora.com](https://clihisn.moltora.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Launch from Start menu or tray icon
